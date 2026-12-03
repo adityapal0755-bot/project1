@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Aditya Pal",
+        "age": 18,
+        "contact": "9131860774",
+        "email": "adityapal2026@gmail.com",
+        "pin": "1234",
+        "accountNo": "4U2z)2@",
+        "balance": 0
+    },
+    {
+        "name": "Aditya Pal",
+        "age": 18,
+        "contact": "9131860774",
+        "email": "adityapal2026@gmail.com",
+        "pin": "1234",
+        "accountNo": "M4^G5*9",
+        "balance": 0
+    },
+    {
+        "name": "Aashi",
+        "age": 19,
+        "contact": "1234567890",
+        "email": "aashibadmosh2026@gmail.com",
+        "pin": "5152",
+        "accountNo": "a0E0%^2",
+        "balance": 9500
+    },
+    {
+        "name": "Akshat",
+        "age": 21,
+        "contact": "1234567890",
+        "email": "akshat2026@gmail.com",
+        "pin": "a4d61865f2e36c38$03c2b1e08cd461f9ee56d237e95abeb27e28248e4e7fdb9558524094d7e08df6",
+        "accountNo": "@4o0o@9",
+        "balance": 0
+    }
+]
